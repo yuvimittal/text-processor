@@ -1,0 +1,9 @@
+{
+	"name": "text-processor",
+	"author": {"name": "Yuvi Mittal", "email": "mittalyuvi02@gmail.com"},
+	"scripts": {
+		"test": "jest",
+		"test:solutions": "cross-env TEST_SOLUTIONS=1 jest",
+		"tsc": "tsc"
+	}
+}
